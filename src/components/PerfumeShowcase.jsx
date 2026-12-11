@@ -3,7 +3,7 @@ function PerfumeShowcase() {
     <section className="mt-10 text-center">
       <div className="overflow-hidden rounded-3xl border border-border bg-surface shadow-sm">
         <img
-          src="/perfume.jpg"
+          src="/perfume2.jpg"
           alt="MALIK EL OUD Perfume"
           className=" w-full object-cover"
         />
